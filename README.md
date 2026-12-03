@@ -18,3 +18,10 @@ Kelas: CE1-F
 
 Repository Latihan Git dan GitHub untuk mata kuliah PTIK
 
+
+
+\##Riwayat Praktikum
+
+* Pertemuan ini: belajar dasar Git
+* Target: memahami add, Commit, log, dan push
+
